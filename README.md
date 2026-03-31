@@ -35,10 +35,6 @@ It does not include the original source snapshot. It only includes paraphrased o
 - Inferring hidden or gated features from the feature-flag structure.
 - Comparing this design against other coding-agent CLIs.
 
-## Highest-Value Files
-
-See [FINDINGS.md](./FINDINGS.md) for the file shortlist and concrete notes.
-
 ## What This Repo Does Not Include
 
 - The source snapshot itself
